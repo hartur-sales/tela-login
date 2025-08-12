@@ -1,11 +1,9 @@
 # Tela de Login
 
-Uma tela simples de login desenvolvida para praticar conhecimentos de frontend (HTML e CSS).
+Uma tela simples de login desenvolvida para praticar conhecimentos de frontend (HTML e CSS) com imagem de fundo facilmente modificável.
 
 ## ✨ Demonstração
-
-![Screenshot da Tela de Login](screenshot.png)
-<!-- Substitua 'screenshot.png' por uma imagem real do projeto, se desejar -->
+<img width="1875" height="916" alt="tela-login" src="https://github.com/user-attachments/assets/c73c50c8-0ca8-475e-8dad-a5f2734b0a88" />
 
 ## 🚀 Tecnologias
 
@@ -15,8 +13,8 @@ Uma tela simples de login desenvolvida para praticar conhecimentos de frontend (
 ## 💡 Funcionalidades
 
 - Interface visual para login
-- Layout responsivo (adapte se o seu for)
-- Estilo moderno e limpo
+- Layout responsivo
+- Estilo moderno e clean
 
 ## 📦 Como usar
 
@@ -25,12 +23,6 @@ Uma tela simples de login desenvolvida para praticar conhecimentos de frontend (
    git clone https://github.com/hartur-sales/tela-login.git
    ```
 2. Abra o arquivo `index.html` no seu navegador.
-
-## 🛠️ Melhorias Futuras
-
-- Validação de formulário
-- Integração com backend para autenticação real
-- Animações e transições
 
 ## 👤 Autor
 
